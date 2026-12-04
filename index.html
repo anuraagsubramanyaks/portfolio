@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anuraag Subramanya K.S. — Portfolio</title>
+    <meta
+      name="description"
+      content="Personal e-portfolio website for Anuraag Subramanya K.S., a second-year B.E. AIML student at REVA University."
+    />
+    <meta property="og:title" content="Anuraag Subramanya K.S. — Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal e-portfolio website for Anuraag Subramanya K.S., a second-year B.E. AIML student at REVA University."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Clean Google Fonts with reliable system fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ================= HEADER & NAVIGATION ================= -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <!-- Simple text-based initials logo -->
+        <a href="#home" class="brand-logo" aria-label="Anuraag Subramanya K.S. Home">ASK</a>
+
+        <!-- Mobile hamburger toggle button -->
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+
+        <!-- Primary navigation links -->
+        <nav class="site-nav" id="nav-menu" aria-label="Primary navigation">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#certifications" class="nav-link">Certifications</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================= A. HOME / HERO SECTION ================= -->
+      <section id="home" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-meta">
+              Bengaluru, Karnataka, India &middot; REVA University
+            </p>
+            <h1 class="hero-title">Hi, I'm Anuraag Subramanya K.S.</h1>
+            <p class="hero-subtitle">AIML Student | Aspiring Software Developer</p>
+            <p class="hero-intro">
+              I'm a second-year Artificial Intelligence and Machine Learning student at REVA
+              University, interested in programming, software development and building practical
+              projects.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View My Projects</a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+          </div>
+
+          <!-- Clean summary card for quick academic & career overview -->
+          <aside class="profile-card" aria-label="Profile Summary">
+            <h2 class="profile-card-title">Student Profile</h2>
+            <dl class="profile-list">
+              <div class="profile-row">
+                <dt>Name</dt>
+                <dd>Anuraag Subramanya K.S.</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Program</dt>
+                <dd>B.E. in AIML</dd>
+              </div>
+              <div class="profile-row">
+                <dt>University</dt>
+                <dd>REVA University</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Current Year</dt>
+                <dd>Second Year</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Expected Graduation</dt>
+                <dd class="tabular-num">2029</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Career Goal</dt>
+                <dd>Aspiring Software Development Intern</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Location</dt>
+                <dd>Bengaluru, Karnataka, India</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ================= B. ABOUT ME SECTION ================= -->
+      <section id="about" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">About Me</h2>
+          </div>
+          <div class="about-content">
+            <p class="about-text">
+              I'm currently pursuing my Bachelor's degree in Artificial Intelligence and Machine
+              Learning at REVA University. I enjoy learning programming, exploring new technologies
+              and developing projects that solve real-world problems. I'm continuously improving my
+              technical skills and looking for opportunities to gain practical industry experience.
+            </p>
+            <p class="about-highlights">
+              <span>Bengaluru, Karnataka, India</span>
+              <span aria-hidden="true">&middot;</span>
+              <span>Aspiring Software Development Intern</span>
+              <span aria-hidden="true">&middot;</span>
+              <span>B.E. AIML (Class of 2029)</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= C. EDUCATION SECTION ================= -->
+      <section id="education" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Education</h2>
+          </div>
+
+          <article class="card education-card">
+            <div class="education-top">
+              <div>
+                <h3 class="card-title">Bachelor of Engineering (B.E.)</h3>
+                <p class="education-specialization">
+                  Artificial Intelligence and Machine Learning
+                </p>
+              </div>
+              <span class="education-year tabular-num">Expected Graduation: 2029</span>
+            </div>
+
+            <dl class="education-details">
+              <div class="detail-item">
+                <dt>Degree</dt>
+                <dd>Bachelor of Engineering (B.E.)</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Specialization</dt>
+                <dd>Artificial Intelligence and Machine Learning</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Institution</dt>
+                <dd>REVA University</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Current Academic Year</dt>
+                <dd>Second Year</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Expected Graduation</dt>
+                <dd class="tabular-num">2029</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= D. TECHNICAL SKILLS SECTION ================= -->
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">
+              Core programming languages, web technologies, and database fundamentals I work with.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <!-- Programming Languages -->
+            <article class="card skill-card">
+              <h3 class="card-title">Programming Languages</h3>
+              <ul class="skill-list">
+                <li class="skill-item">Python</li>
+                <li class="skill-item">C</li>
+                <li class="skill-item">C++</li>
+              </ul>
+            </article>
+
+            <!-- Web Development -->
+            <article class="card skill-card">
+              <h3 class="card-title">Web Development</h3>
+              <ul class="skill-list">
+                <li class="skill-item">HTML</li>
+                <li class="skill-item">CSS</li>
+              </ul>
+            </article>
+
+            <!-- Database -->
+            <article class="card skill-card">
+              <h3 class="card-title">Database</h3>
+              <ul class="skill-list">
+                <li class="skill-item">SQL</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= E. PROJECTS SECTION ================= -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header section-header-row">
+            <div>
+              <h2 class="section-title">Projects</h2>
+              <p class="section-subtitle">
+                Practical software and hardware projects built during my academic journey.
+              </p>
+            </div>
+            <a
+              href="https://github.com/anuraagsubramanyaks"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              Visit GitHub Profile
+            </a>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="card project-card">
+              <div class="project-body">
+                <h3 class="card-title">Spendwise – Expense Reimbursement System</h3>
+                <p class="card-text">
+                  A web application designed to help employees submit and track business expenses.
+                  Includes employee and manager workflows. I contributed to the frontend and
+                  backend development.
+                </p>
+              </div>
+              <div class="project-meta">
+                <span>Web Application</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>Frontend &amp; Backend Development</span>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="card project-card">
+              <div class="project-body">
+                <h3 class="card-title">IoT Air Quality Monitoring System</h3>
+                <p class="card-text">
+                  A project using ESP32 and MQ-135 sensor. Designed to measure and monitor air
+                  quality.
+                </p>
+              </div>
+              <div class="project-meta">
+                <span>ESP32</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>MQ-135 Sensor</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>IoT</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= F. CERTIFICATIONS SECTION ================= -->
+      <section id="certifications" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Certifications</h2>
+          </div>
+
+          <article class="card certification-card">
+            <div class="certification-info">
+              <p class="certification-platform">Platform: Udemy</p>
+              <h3 class="card-title">Data Structures and Algorithms (DSA) in Python</h3>
+            </div>
+
+            <div class="certification-actions">
+              <!-- TODO: Replace "#certificate-url-placeholder" with your actual Udemy certificate URL -->
+              <a
+                href="#certificate-url-placeholder"
+                id="view-certificate-btn"
+                class="btn btn-primary"
+                data-placeholder="true"
+              >
+                View Certificate
+              </a>
+            </div>
+          </article>
+
+          <!-- Clean inline notice shown when placeholder button is clicked -->
+          <p id="certificate-notice" class="inline-notice" role="status" hidden>
+            Certificate link placeholder: add your actual Udemy certificate URL in
+            <code>index.html</code> when ready.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= G. ACHIEVEMENTS & ACTIVITIES SECTION ================= -->
+      <section id="achievements" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Achievements and Activities</h2>
+          </div>
+
+          <div class="achievements-grid">
+            <article class="card">
+              <h3 class="card-title">Technical &amp; Academic</h3>
+              <ul class="bullet-list">
+                <li>Participated in hackathons.</li>
+                <li>Worked on practical software development projects.</li>
+                <li>Interested in continuous learning and improving programming skills.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Extracurricular Interest</h3>
+              <ul class="bullet-list">
+                <li>Guitarist and band member.</li>
+                <li>Experience in live music performances.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= H. CONTACT ME SECTION ================= -->
+      <section id="contact" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Contact Me</h2>
+            <p class="section-subtitle">
+              Feel free to reach out regarding software development internships or project
+              collaborations.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="card contact-card">
+              <span class="contact-label">Email</span>
+              <a href="mailto:anuraagsubramanya27@gmail.com" class="contact-link">
+                anuraagsubramanya27@gmail.com
+              </a>
+              <button
+                type="button"
+                id="copy-email-btn"
+                class="copy-btn"
+                data-email="anuraagsubramanya27@gmail.com"
+              >
+                Copy Email
+              </button>
+            </div>
+
+            <div class="card contact-card">
+              <span class="contact-label">Phone</span>
+              <a href="tel:+919632898944" class="contact-link tabular-num">+91 9632898944</a>
+            </div>
+
+            <div class="card contact-card">
+              <span class="contact-label">Location</span>
+              <p class="contact-value">Bengaluru, Karnataka, India.</p>
+            </div>
+
+            <div class="card contact-card">
+              <span class="contact-label">GitHub</span>
+              <a
+                href="https://github.com/anuraagsubramanyaks"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                github.com/anuraagsubramanyaks
+              </a>
+            </div>
+
+            <div class="card contact-card">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/anuraagsubramanyaks"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                linkedin.com/in/anuraagsubramanyaks
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">&copy; 2026 Anuraag Subramanya K.S. All Rights Reserved.</p>
+        <a href="#home" class="footer-top-link">Back to top</a>
+      </div>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js" defer></script>
+  </body>
+</html>
